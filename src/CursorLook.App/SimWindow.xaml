@@ -1,0 +1,26 @@
+<Window x:Class="CursorLook.App.SimWindow"
+        Icon="/Assets/CursorLook.ico"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:CursorLook.App"
+        Title="{local:Tr Sim_Title}" Width="1280" Height="800" WindowStartupLocation="CenterScreen">
+    <DockPanel>
+        <Border DockPanel.Dock="Top" Padding="16,10,16,4">
+            <StackPanel>
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="FOV" VerticalAlignment="Center" Width="40" />
+                    <Slider x:Name="FovSlider" Width="260" Minimum="20" Maximum="140" Value="78" VerticalAlignment="Center"
+                            ValueChanged="Fov_Changed" />
+                    <TextBlock x:Name="FovText" Width="50" VerticalAlignment="Center" Margin="6,0,24,0" />
+                    <TextBlock Text="{local:Tr Sim_Delay}" VerticalAlignment="Center" Margin="0,0,8,0" />
+                    <Slider x:Name="DelaySlider" Width="200" Minimum="0" Maximum="80" Value="20" VerticalAlignment="Center"
+                            ValueChanged="Delay_Changed" />
+                    <TextBlock x:Name="DelayText" Width="60" VerticalAlignment="Center" Margin="6,0,0,0" />
+                </StackPanel>
+                <TextBlock Style="{StaticResource Note}"
+                           Text="{local:Tr Sim_Help}" />
+            </StackPanel>
+        </Border>
+        <local:SimView x:Name="View" ClipToBounds="True" />
+    </DockPanel>
+</Window>

@@ -13,8 +13,6 @@
 
 [English](#english) · [Русский](#русский)
 
-<!-- GIF: main demo — the camera follows the cursor, the crosshair stays on a cockpit switch -->
-
 </div>
 
 ---
@@ -30,7 +28,10 @@ and drifts to the centre of the screen together with it, as if it were part of t
 It feels like the flashlight in indie horror games: the light moves instantly, and the camera
 gently catches up to keep it in the middle of the view. No head tracker, no extra keys — just the mouse.
 
-<!-- GIF: pointing at a switch on the side panel; the camera turns, the cursor stays on the switch -->
+| DCS with a modified Lua file | With CursorLook |
+|:---:|:---:|
+| <img src="docs/default.gif" width="100%" alt="DCS with a modified Lua file" /> | <img src="docs/cursorlook.gif" width="100%" alt="DCS with CursorLook" /> |
+| The mouse moves the cursor and turns the camera at the same time, but the cursor lives on the screen, not in the cockpit — while the view turns, it slides past the switches | The cursor is attached to the cockpit: the view turns, and the cursor stays on the switch you pointed at, travelling to the centre together with it |
 
 **What you get:**
 
@@ -204,7 +205,10 @@ dotnet publish src\CursorLook.App\CursorLook.App.csproj -c Release -r win-x64 --
 Похоже на фонарик в инди-хоррорах: свет двигается сразу, а камера мягко догоняет его,
 чтобы он оставался в центре. Без трекера головы и лишних клавиш — только мышь.
 
-<!-- GIF: наводим на тумблер на боковой панели; камера доворачивает, курсор остаётся на тумблере -->
+| DCS с изменённым Lua-файлом | С CursorLook |
+|:---:|:---:|
+| <img src="docs/default.gif" width="100%" alt="DCS с изменённым Lua-файлом" /> | <img src="docs/cursorlook.gif" width="100%" alt="DCS с CursorLook" /> |
+| Мышь одновременно двигает курсор и поворачивает камеру, но курсор живёт на экране, а не в кабине — пока взгляд поворачивается, он проезжает мимо кнопок | Курсор прикреплён к кабине: взгляд поворачивается, а курсор остаётся на кнопке, на которую вы навели, и вместе с ней приходит в центр |
 
 **Что вы получаете:**
 

@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>CursorLook</AssemblyName>
+    <RootNamespace>CursorLook.App</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Version>0.3.0</Version>
+    <ApplicationIcon>Assets\CursorLook.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CursorLook.Core\CursorLook.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\dcs\CursorLookHook.lua" LogicalName="CursorLookHook.lua" />
+    <Resource Include="Assets\CursorLook.ico" />
+    <Resource Include="Assets\Logo.png" />
+  </ItemGroup>
+
+</Project>
